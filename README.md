@@ -1,9 +1,11 @@
+**⚠️ Archived Repository:** This repository is archived and no longer maintained. It relies on MinIO for object/image storage, which was archived upstream in February 2026 after discontinuing open-source community binary releases and maintenance.
+---
+
 ![Static Badge](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white) ![Static Badge](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![Static Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Static Badge](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Static Badge](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Static Badge](https://img.shields.io/badge/redis-%23DD0031.svg?&style=for-the-badge&logo=redis&logoColor=white) 
 # The Mini Store
 
 ## Description
------------
 This is a mini e-commerce portal project.
 This project uses django as backend and React as fronend, decoupled. The backend runs at port "8000", and frontend runs at "3000".
 This project uses minIO as image storage technology, and runs on port 9000. The files can be viewed in browser by the url: `http://localhost:9001` and then by signing in with username and password.
